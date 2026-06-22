@@ -1,0 +1,70 @@
+---
+title: "ITP-Shopify Store - Assignment 1 - Shopify Orientation and Admin Exploration"
+author: "Rosarie Maramag"
+date: today
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+## Introduction
+
+In this assignment, I went through the basic setup and training for Shopify to see how it works as an ecommerce platform. This will help me understand how online stores manage everything behind the scenes, which is great preparation for our upcoming work with the CPP Farm Store.
+
+------------------------------------------------------------------------
+
+## Evidence of Shopify Learning Completion {#sec-learning}
+
+I went through the required Shopify Academy courses including the introductions to the admin area and how development works on the platform.
+
+![Shopify Academy Course Completion Evidence](learning_evidence.png)
+
+> **What I Learned:** The biggest takeaway for me was seeing how organized the backend dashboard is. Instead of needing different apps for everything, Shopify keeps your orders, inventory, and customer data all in one central spot.
+
+------------------------------------------------------------------------
+
+## Shopify Admin Exploration Screenshot {#sec-admin}
+
+I also set up a practice Shopify account so I could actually click around and explore the dashboard myself.
+
+![My Shopify Admin Dashboard Interface](admin_screenshot.png)
+
+------------------------------------------------------------------------
+
+## Feature Reflection {#sec-features}
+
+After exploring the dashboard and finishing the videos, these are the five features I think are the most important for running an online store:
+
+1.  **Products & Collections:** You can easily add items with their prices and pictures. The collections feature lets you group items together like putting seasonal produce or sale items on their own page so they are easy to find.
+
+2.  **Orders & Customers:** The orders tab lets you see every sale and track if it has been shipped yet. The customers section builds a list of everyone who has bought from you, which helps you see who your regular shoppers are.
+
+3.  **Analytics:** This gives you a quick look at your store's health. It shows real time data like how many people are visiting your site and how much money you've made, which will be super helpful when we connect Google Analytics 4 later.
+
+4.  **Themes & Customization:** This is the visual part of the store. Shopify uses a drag and drop editor so you can change your website's colors and look without needing to know how to code.
+
+5.  **Apps & Ecosystem:** Think of this like an app store for your website. If you want to add a special shipping calculator or an email newsletter system, you can just install an app to handle it instantly.
+
+------------------------------------------------------------------------
+
+## CPP Farm Store Application Reflection
+
+::: callout-note
+### How This Helps the CPP Farm Store
+
+Using Shopify would be a huge upgrade for a local business like the CPP Farm Store. Right now they could use Shopify's "Collections" feature to easily organize things like fresh campus produce, plants, and seasonal items so people can see them online. The best part is the inventory tracking it would automatically update stock numbers whether someone buys a jar of honey online or walks into the physical store, which stops them from accidentally selling things they don't actually have. Plus they could turn on "Local Pickup" so students and staff could order fresh food online and just swing by campus to grab it quickly.
+:::
+
+------------------------------------------------------------------------
+
+## Appendix {#sec-appendix}
+
+-   **GitHub Repository URL:** \[We will paste your code link here in a later step!\]
+-   **Published Website URL:** \[We will paste your live website link here in a later step!\]
